@@ -19,9 +19,9 @@
 # limitations under the License.
 
 import os
-import requests
-
 from html import escape
+
+import requests
 
 import utils
 
@@ -133,10 +133,10 @@ def get_headers():
 
 def get_access_token():
     global token
-    token = os.getenv("LINEAGE_CROWDIN_API_TOKEN")
+    token = os.getenv("PIXELOS_CROWDIN_API_TOKEN")
     if token is None:
         print(
-            "Could not determine api token, please export LINEAGE_CROWDIN_API_TOKEN to the environment!"
+            "Could not determine api token, please export PIXELOS_CROWDIN_API_TOKEN to the environment!"
         )
         exit(-1)
 
@@ -150,7 +150,7 @@ def get_managers(project_ids):
                 "username": data["data"]["username"],
                 "fullName": data["data"]["fullName"],
             }
-            if user["username"] == "LineageOS":
+            if user["username"] == "PixelOS":
                 continue
             if user not in managers:
                 managers.append(user)

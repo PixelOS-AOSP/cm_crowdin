@@ -1,0 +1,44 @@
+# sixteen-qpr1.yaml
+#
+# Crowdin configuration file for LineageOS
+#
+# Copyright (C) 2014-2016 The CyanogenMod Project
+# Copyright (C) 2017-2025 The LineageOS Project
+# Copyright (C) 2025 PixelOS
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#   http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+"api_token_env": PIXELOS_CROWDIN_API_TOKEN
+"base_path_env": PIXELOS_CROWDIN_BASE_PATH_SIXTEEN_QPR1
+"project_id": 511738
+"preserve_hierarchy": true
+
+"files":
+  [
+    {
+      "source": "/frameworks/base/packages/SettingsLib/res/values/custom_strings.xml",
+      "translation": "/frameworks/base/packages/SettingsLib/res/values-%android_code%/%original_file_name%",
+    },
+    {
+      "source": "/frameworks/base/packages/SystemUI/res/values/custom_strings.xml",
+      "translation": "/frameworks/base/packages/SystemUI/res/values-%android_code%/%original_file_name%",
+    },
+    {
+      "source": "/packages/apps/Settings/res/values/custom_strings.xml",
+      "translation": "/packages/apps/Settings/res/values-%android_code%/%original_file_name%",
+    },
+    {
+      "source": "/packages/apps/Updater/app/src/main/res/values/strings.xml",
+      "translation": "/packages/apps/Updater/app/src/main/res/values-%android_code%/%original_file_name%",
+    },
+  ]
