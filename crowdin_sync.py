@@ -23,8 +23,7 @@
 import argparse
 import os
 import sys
-
-from signal import signal, SIGINT
+from signal import SIGINT, signal
 
 import download
 import from_zip
@@ -43,10 +42,10 @@ _DONE = False
 
 def parse_args():
     parser = argparse.ArgumentParser(
-        description="Synchronising LineageOS' translations with Crowdin"
+        description="Synchronising PixelOS' translations with Crowdin"
     )
     parser.add_argument("-u", "--username", help="Gerrit username")
-    parser.add_argument("-b", "--branch", help="LineageOS branch", required=True)
+    parser.add_argument("-b", "--branch", help="PixelOS branch", required=True)
     parser.add_argument("-c", "--config", help="Custom yaml config")
     parser.add_argument(
         "--upload-sources", action="store_true", help="Upload sources to Crowdin"
@@ -84,7 +83,7 @@ def parse_args():
         "-w",
         "--generate_wiki_list",
         action="store_true",
-        help="Get the proofreader list for the wiki"
+        help="Get the proofreader list for the wiki",
     )
     return parser.parse_args()
 

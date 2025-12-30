@@ -84,12 +84,15 @@ def vote(branch, username, owner, message):
     for change in changes:
         print(f"Voting on commit {changes[change]}: ", end="")
         # Add Code-Review +1 and Verified+1 labels
-        cmd = utils.get_gerrit_base_cmd(username) + [
-            "review",
-            "--verified +1",
-            "--code-review +1",  # we often can't self-CR+2 (limited by admin), submitter needs to do that
-            change,
-        ]
+        cmd = (
+            utils.get_gerrit_base_cmd(username)
+            + [
+                "review",
+                "--verified +1",
+                "--code-review +1",  # we often can't self-CR+2 (limited by admin), submitter needs to do that
+                change,
+            ]
+        )
         if message:
             cmd += ["--message", f"'{message}'"]
         msg, code = utils.run_subprocess(cmd, True)
@@ -112,10 +115,10 @@ def get_open_changes(branch, username, owner):
     owner_arg = "" if owner is None else f"owner:{owner}"
 
     # If branch is >= lineage-20.0, we want to also get lineage-20 changes
-    if re.match("^lineage-[2-9]\d\.\d$", branch):
-        branch_arg = f"(branch:{branch} or branch:{branch[:-2]})"
-    else:
-        branch_arg = f"branch:{branch}"
+    # if re.match("^pixelos-[1-9]\d\.\d$", branch):
+    #    branch_arg = f"(branch:{branch} or branch:{branch[:-2]})"
+    # else:
+    branch_arg = f"branch:{branch}"
 
     # Find all open translation changes
     cmd = utils.get_gerrit_base_cmd(username) + [

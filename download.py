@@ -20,12 +20,12 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-import git
 import os
 import re
 import shutil
 import sys
 
+import git
 from lxml import etree
 
 import utils
@@ -165,7 +165,7 @@ def push_as_commit(
     # Push commit
     try:
         repo.git.push(
-            f"ssh://{username}@review.lineageos.org:29418/{project_name}",
+            f"ssh://{username}@review.pixelos.net:29418/{project_name}",
             f"HEAD:refs/for/{branch}%topic=translation",
         )
         print("Successfully pushed!")
