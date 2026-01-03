@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b1043d0_974acf16",
+        "filename": "config/sixteen-qpr1.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1000028
+      },
+      "writtenOn": "2026-01-03T21:06:35Z",
+      "side": 1,
+      "message": "```suggestion\n# Copyright (C) 2026 PixelOS\n```",
+      "revId": "d933362ae6b8f0e0de6c63f24f07180c2848083d",
+      "serverId": "58543e18-2196-4633-8043-7787712585ad"
+    }
+  ]
+}
